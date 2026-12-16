@@ -1717,5 +1717,101 @@
     "description": "Sacha traces the web's fandom roots and shows how small, personal, DIY spaces can help us escape algorithmic doom loops, reclaim creativity, and rebuild a more human internet.",
     "slides": "https://www.sachajudd.com/the-good-internet-directors-cut/",
     "video": "https://www.youtube.com/watch?v=29-slCtUGMY&list=PLXmT1r4krsTo5KtThq4dATD_ctsV8mdJQ&index=8&t=117s"
+  },
+  {
+    "title": "CSS is DOOMed",
+    "tags": ["css", "fun", "creativity"],
+    "duration": 40,
+    "speakerId": "2026_niels",
+    "slug": "2026_niels",
+    "eventId": "2026",
+    "order": 1,
+    "description": "Let's take CSS where it has not gone before. What would happen if you took the classic game DOOM and tried to recreate it in CSS? Every wall, floor, ceiling, barrel, imp and fireball is a <div>. Thousands of them in total, all positioned in 3D space using CSS 3D transforms that will almost bring browsers to their knees. Sprinkle on a good dose of CSS trigonometry functions, animations, filters, clipping paths, animations and transitions… and a bit of JavaScript too, and you'll get a fully playable game - even with network multiplayer support.",
+    "slides": "https://media.ffconf.org/2026/1.pdf",
+    "video": "https://www.youtube.com/watch?v=n7d3AjmDmJU"
+  },
+  {
+    "title": "Under one canvas: building a more inclusive browser game",
+    "tags": ["accessibility", "javascript"],
+    "duration": 40,
+    "speakerId": "2026_helen",
+    "slug": "2026_helen",
+    "eventId": "2026",
+    "order": 2,
+    "description": "The HTML canvas element gives us creative freedom, but it leaves many people behind. Keyboard users, voice control users and others can miss out entirely. Can we build a browser game in canvas without leaving those players behind?",
+    "slides": "https://media.ffconf.org/2026/2.pdf",
+    "video": "https://www.youtube.com/watch?v=M92qsAsV_EY"
+  },
+  {
+    "title": "The journey of a fast accessible web app: lessons from 25 years of traintimes.org.uk",
+    "tags": ["performance", "accessibility"],
+    "duration": 40,
+    "speakerId": "2026_matthew",
+    "slug": "2026_matthew",
+    "eventId": "2026",
+    "order": 3,
+    "description": "I've been running traintimes.org.uk since 2001, providing live departure boards and journey planning faster than the official site, and in this talk I will show you why and how, and why you should care?",
+    "slides": "https://media.ffconf.org/2026/3.pdf",
+    "video": "https://www.youtube.com/watch?v=4S0RLnOtqN4"
+  },
+  {
+    "title": "Prefers enhanced motion",
+    "tags": ["css", "creativity", "accessibility"],
+    "duration": 40,
+    "speakerId": "2026_cyd",
+    "slug": "2026_cyd",
+    "eventId": "2026",
+    "order": 4,
+    "description": "The way most creative developers experience the web is completely different from how most users experience it. For us it's a place to experiment, a technical challenge or a creative playground. For most users it's \"just\" a tool to get things done and the really uncomfortable part is, that some of the things we add to make websites \"better\", are actively making that harder.\n\nSometimes it can feel like we're designing experiences for ourselves and just hoping that users can keep up. This talk shows you how to responsibly add enhancements to your websites.",
+    "slides": "https://media.ffconf.org/2026/4.pdf",
+    "video": "https://www.youtube.com/watch?v=xkYOd4K5a8k"
+  },
+  {
+    "title": "Extra Hot Takes: Lessons on chaos, customers, and better systems from a chicken restaurant",
+    "tags": ["betterment", "big web ideas"],
+    "duration": 40,
+    "speakerId": "2026_deeksha",
+    "slug": "2026_deeksha",
+    "eventId": "2026",
+    "order": 5,
+    "description": "The best insights about users and systems come from unexpected places. Two years supervising a chicken restaurant taught me more about building better experiences than any classroom ever could.",
+    "slides": "https://media.ffconf.org/2026/5.pdf",
+    "video": "https://www.youtube.com/watch?v=CP8VDy7z7IU"
+  },
+  {
+    "title": "The future of the web is green",
+    "tags": ["betterment", "standards"],
+    "duration": 40,
+    "speakerId": "2026_hidde",
+    "slug": "2026_hidde",
+    "eventId": "2026",
+    "order": 6,
+    "description": "The tech sector has an elephant in the room: the energy use of digital services can be enormous. In 2024, the World Bank estimated the internet to account for 1-4% of global greenhouse emissions, similar to aviation. The good news is: there are documented and measurable opportunities to improve. From code to infrastructure. As web developers, we can make the web greener at work.\n\nIn this talk, we'll look at best practices from the W3C's new Web Sustainability Guidelines and beyond, focusing on lessons you can apply today.",
+    "slides": "https://media.ffconf.org/2026/6.pdf",
+    "video": "https://www.youtube.com/watch?v=XnjObKRS0Wc"
+  },
+  {
+    "title": "Revenants",
+    "tags": ["big web ideas", "history"],
+    "duration": 40,
+    "speakerId": "2026_cennydd",
+    "slug": "2026_cennydd",
+    "eventId": "2026",
+    "order": 7,
+    "description": "The web was a technical marvel that soon became a utopian project. But whose utopia?\n\nDepends who you asked. What values and visions do we see in today's web? How can we fight for alternatives?",
+    "slides": "https://media.ffconf.org/2026/7.pdf",
+    "video": "https://www.youtube.com/watch?v=w2-v-BO6Ujc"
+  },
+  {
+    "title": "R&D of the modern human",
+    "tags": ["big web ideas", "betterment"],
+    "duration": 40,
+    "speakerId": "2026_lena",
+    "slug": "2026_lena",
+    "eventId": "2026",
+    "order": 8,
+    "description": "Between layoffs, AI hype, and a barely recognizable industry, many of us in tech are wondering: now what? This talk explores that question by looking at how we become who we are, who gets to shape us and our futures, and what we make of it all.",
+    "slides": "https://media.ffconf.org/2026/8.pdf",
+    "video": "https://www.youtube.com/watch?v=U3JdCKSf5ks"
   }
 ]

@@ -1226,5 +1226,92 @@
       "Blog": "https://gearsco.de/",
       "BlueSky": "https://bsky.app/profile/gearsco.de"
     }
+  },
+  {
+    "name": "Niels Leenheer",
+    "id": "2026_niels",
+    "url": "https://nielsleenheer.com/",
+    "bio": "I created my first website in 1994. More than 30 years later I am still creating stuff for the web – with slightly more divs and JavaScript, and a bit less tables, frames and image maps. The web has taken an amazing journey and I am so happy to be a part of it.",
+    "photo": "/images/speakers/neils.avif",
+    "websites": {
+      "Website": "https://nielsleenheer.com/",
+      "BlueSky": "https://bsky.app/profile/html5test.com"
+    }
+  },
+  {
+    "name": "Helen Brockelbank",
+    "id": "2026_helen",
+    "url": "https://www.linkedin.com/in/helen-brockelbank-75250452/",
+    "bio": "An artsy kid who discovered Notepad and a browser were cheaper than a new set of acrylics or a sketchbook.",
+    "photo": "/images/speakers/helen.avif",
+    "websites": {
+      "LinkedIn": "https://www.linkedin.com/in/helen-brockelbank-75250452/"
+    }
+  },
+  {
+    "name": "Matthew Somerville",
+    "id": "2026_matthew",
+    "url": "https://dracos.co.uk/",
+    "bio": "My mum brought home a BBC B from her job as a teacher at an adult further education college, along with some Acornsoft games and Usborne books. `PLOT 85, 100, 100` and `*REPTON` was all it took.",
+    "photo": "/images/speakers/matthew.avif",
+    "websites": {
+      "Website": "https://dracos.co.uk/",
+      "BlueSky": "https://bsky.app/profile/dracos.co.uk"
+    }
+  },
+  {
+    "name": "Cyd Stumpel",
+    "id": "2026_cyd",
+    "url": "https://cydstumpel.nl/",
+    "bio": "I got so obsessed with proving I actually knew what I was doing that I accidentally became a conference speaker and a university teacher.",
+    "photo": "/images/speakers/cyd.avif",
+    "websites": {
+      "Website": "https://cydstumpel.nl/",
+      "BlueSky": "https://bsky.app/profile/cydstumpel.nl"
+    }
+  },
+  {
+    "name": "Deeksha Bhushan",
+    "id": "2026_deeksha",
+    "url": "https://www.linkedin.com/in/deeksha-bhushan/",
+    "bio": "I've been my family's unofficial IT department since I was a child. From broken TV remotes to vanished music libraries, everything was game. I now live on a different continent to most of them, and they still video call me instead of asking my brother, who's often in the room with them. Turns out translating \"it's not working\" into what someone actually needs is the job I've been doing all along.",
+    "photo": "/images/speakers/deeksha.avif",
+    "websites": {
+      "LinkedIn": "https://www.linkedin.com/in/deeksha-bhushan/"
+    }
+  },
+  {
+    "name": "Hidde de Vries",
+    "id": "2026_hidde",
+    "url": "https://hidde.blog/",
+    "bio": "The moment I found out that CU2, the Dutch social network of the early 2000s (now an adult dating website, allegedly), allowed for styling user profiles with HTML, CSS and JS (!), I couldn't stop myself from starting learn some of my favourite programming languages.",
+    "photo": "/images/speakers/hidde.avif",
+    "websites": {
+      "Blog": "https://hidde.blog/",
+      "Mastodon": "https://front-end.social/@hdv"
+    }
+  },
+  {
+    "name": "Cennydd Bowles",
+    "id": "2026_cennydd",
+    "url": "https://cennydd.com/",
+    "bio": "I fell in love with technology, but fell out of love with the industry that made it.",
+    "photo": "/images/speakers/cennydd.avif",
+    "websites": {
+      "Website": "https://cennydd.com/",
+      "LinkedIn": "https://www.linkedin.com/in/cennydd/"
+    }
+  },
+  {
+    "name": "Lena Reinhard",
+    "id": "2026_lena",
+    "url": "https://lenareinhard.com/",
+    "bio": "Look, see, make, make more, remake. Repeat.",
+    "photo": "/images/speakers/lena.avif",
+    "websites": {
+      "Website": "https://lenareinhard.com/",
+      "BlueSky": "https://bsky.app/profile/lenareinhard.com",
+      "LinkedIn": "https://www.linkedin.com/in/lenareinhard/"
+    }
   }
 ]

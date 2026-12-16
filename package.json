@@ -36,11 +36,13 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2",
     "@11ty/eleventy-plugin-rss": "^1.0.6",
+    "@remy/envy": "^4.0.2",
     "@xenova/transformers": "^2.17.2",
     "apollo-server-testing": "^2.25.3",
     "date-fns": "^1.30.1",
     "eslint": "^9.39.1",
     "eslint-plugin-node": "^11.1.0",
-    "globals": "^16.5.0"
+    "globals": "^16.5.0",
+    "renvy": "^4.1.0"
   }
 }
