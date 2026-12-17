@@ -1812,6 +1812,7 @@
     "order": 8,
     "description": "Between layoffs, AI hype, and a barely recognizable industry, many of us in tech are wondering: now what? This talk explores that question by looking at how we become who we are, who gets to shape us and our futures, and what we make of it all.",
     "slides": "https://media.ffconf.org/2026/8.pdf",
-    "video": "https://www.youtube.com/watch?v=U3JdCKSf5ks"
+    "video": "https://www.youtube.com/watch?v=U3JdCKSf5ks",
+    "note": "Note from the speaker: On slide 44, I cite AI systems being described as \"profoundly conservative seers\"; the citation is from Shannon Vallor's book, but the description originally stems from Abeba Birhane. I apologize for the misattribution. You can find all sources at https://www.lenareinhard.com/articles/research-and-development-of-the-modern-human-talk-ffconf-2026"
   }
 ]

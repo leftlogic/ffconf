@@ -12,6 +12,7 @@ const query = `query {
     slides
     order
     tags
+    note
     event {
       year
     }

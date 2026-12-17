@@ -53,10 +53,13 @@ css: talk.css
     </div>
   </section>
 
-
   <section class="descriptions">
     <h2>Talk description</h2>
     <div>{{ talk.description | markdown | safe }}</div>
+
+    {% if talk.note %}
+    <div class="note">{{ talk.note | markdown | safe }}</div>
+    {% endif %}
 
   {% set summaryPath = "src/_data/session_summary/" + talk.slug + ".md" %}
   {% if summaryPath | fileExists %}

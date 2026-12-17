@@ -25,6 +25,7 @@ type Session {
   id: ID!
   audio: String
   description: String
+  note: String
   duration: Int
   event: Event!
   order: Int

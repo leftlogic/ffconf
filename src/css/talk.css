@@ -413,3 +413,8 @@
     gap: var(--ff-space-4);
   }
 }
+
+.note * {
+  font-size: 0.9rem;
+  font-style: italic;
+}
