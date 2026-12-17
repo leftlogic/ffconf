@@ -1,5 +1,5 @@
 ---
-title: [FFConf] 2026 final videos (4/4), huge thanks, and happy holidays
+title: 2026 final videos (4/4), huge thanks, and happy holidays
 date: 2026-12-17
 ---
 
